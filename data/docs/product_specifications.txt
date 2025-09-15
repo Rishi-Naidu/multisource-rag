@@ -1,0 +1,34 @@
+
+        PRODUCT SPECIFICATIONS
+        
+        Laptop Pro X1 - Technical Specifications
+        
+        Display:
+        - 15.6-inch 4K OLED display
+        - 3840 x 2160 resolution
+        - 100% DCI-P3 color gamut
+        - Touch screen capability
+        
+        Performance:
+        - Intel Core i7-12700H processor
+        - 16GB DDR5 RAM (expandable to 32GB)
+        - 1TB NVMe SSD storage
+        - NVIDIA RTX 4060 graphics card
+        
+        Connectivity:
+        - Wi-Fi 6E support
+        - Bluetooth 5.2
+        - USB-C ports (2x)
+        - USB-A ports (2x)
+        - HDMI 2.1 output
+        - 3.5mm audio jack
+        
+        Battery:
+        - 90Wh lithium-ion battery
+        - Up to 12 hours of usage
+        - Fast charging support (0-80% in 1 hour)
+        
+        Operating System:
+        - Windows 11 Pro
+        - Pre-installed productivity software
+        
